@@ -6,4 +6,13 @@ PET - Pet Emotion Tracking application
 
 
 # Motivation 
- 
+
+# Overall Structure
+
+## YOLOv8
+
+## Flask
+
+## Server
+
+## Android APP
