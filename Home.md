@@ -24,8 +24,7 @@ We aim to develop a system that analyzes abnormal behaviors or emotions in pets 
 # Overall Structure
 The overall structure is as follows :    
 * The camera transmits video information to the server, where the footage is analyzed to initially detect the presence of the companion animal.      
-* Subsequently, the system classifies the observed behavior,     
-compares it with previously analyzed data, and transmits the categorized status to the user through a mobile application.    
+* Subsequently, the system classifies the observed behavior, compares it with previously analyzed data, and transmits the categorized status to the user through a mobile application.    
 * In case of abnormal behavior, the system sends a notification to alert the user.   
     
 ***
