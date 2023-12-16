@@ -9,9 +9,7 @@ PET - Pet Emotion Tracking application
 
 # Overall Structure
 
-## YOLOv8
-
-## Flask
+## YOLOv8 & Flask
 
 ## Server
 
