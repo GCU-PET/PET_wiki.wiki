@@ -23,9 +23,13 @@ We aim to develop a system that analyzes abnormal behaviors or emotions in pets 
 The overall structure is as follows :    
 The camera transmits video information to the server, where the footage is analyzed to initially detect the presence of the companion animal.      
 Subsequently, the system classifies the observed behavior, compares it with previously analyzed data, and transmits the categorized status to the user through a mobile application.    
-In case of abnormal behavior, the system sends a notification to alert the user.
+In case of abnormal behavior, the system sends a notification to alert the user.   
+    
+<img width="512" alt="image" src="https://github.com/GCU-PET/PET_wiki/assets/127282538/49b648a6-7a2a-4ff1-84e6-592a9905d469">       
+<img width="700" alt="image" src="https://github.com/GCU-PET/PET_wiki/assets/127282538/a44205b8-2eb9-4e12-95a0-2e8e441560fd">    
+<img width="512" alt="image" src="https://github.com/GCU-PET/PET_wiki/assets/127282538/5e7c677a-b150-417d-93f7-0151c7f81875">    
    
-Our team use 어쩌구 저쩌구 
+As shown in the above image,
 
 ## YOLOv8 & Flask
 
