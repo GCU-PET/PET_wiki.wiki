@@ -15,6 +15,8 @@ However, among the general population, there are not many individuals who can ac
 As a result, people often install home cameras to check on their pets' well-being when they are not at home.    
 However, simply installing a home camera does not necessarily lead to a quick recognition of any issues with the pet.   
     
+***
+
 Our team have decided to focus on analyzing the behavior of companion animals.    
 We aim to develop a system that analyzes abnormal behaviors or emotions in pets and provides this information to pet owners through a mobile app.
 
@@ -30,10 +32,8 @@ In case of abnormal behavior, the system sends a notification to alert the user.
 <img width="512" alt="image" src="https://github.com/GCU-PET/PET_wiki/assets/127282538/49b648a6-7a2a-4ff1-84e6-592a9905d469">       
 <img width="700" alt="image" src="https://github.com/GCU-PET/PET_wiki/assets/127282538/a44205b8-2eb9-4e12-95a0-2e8e441560fd">    
 <img width="512" alt="image" src="https://github.com/GCU-PET/PET_wiki/assets/127282538/5e7c677a-b150-417d-93f7-0151c7f81875">
-
-***
-
+     
 As shown in the above image,    
-Using a webcam, Node.js extracts images from animal (video) recognition every second (subject to modification later).    
-The images received by the Node.js server are classified using YOLOv8 and Flask to determine the posture or appearance of the animal.   
-The classified data is then stored on the server, and the stored data is made available for user verification through the app.   
+* Using a webcam, Node.js extracts images from animal (video) recognition every second (subject to modification later).    
+* The images received by the Node.js server are classified using YOLOv8 and Flask to determine the posture or appearance of the animal.   
+* The classified data is then stored on the server, and the stored data is made available for user verification through the app.   
