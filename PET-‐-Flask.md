@@ -12,10 +12,9 @@ The third used YOLO8n, and was trained with epoch=100.
 
 I tried to make a model with better accuracy by making them learn several times.
 
-<br>
-# YOLOv8 Predict
 
-![image](https://github.com/GCU-PET/PET_wiki/assets/112566149/e676ca54-58ed-4d3d-9dcc-71a30f87edab)
+# YOLOv8 Predict
+<img src="https://github.com/GCU-PET/PET_wiki/assets/112566149/e676ca54-58ed-4d3d-9dcc-71a30f87edab" width="50%" height="50%"/> <br/>
 The learned YOLO model is used in the Flask server. The image received from Node.js is analyzed for posture using YOLO, and the analyzed value is returned to Node.js.
 
 ```python
