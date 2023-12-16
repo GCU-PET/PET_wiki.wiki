@@ -14,8 +14,21 @@ I tried to make a model with better accuracy by making them learn several times.
 
 
 # YOLOv8 Predict
-<img src="https://github.com/GCU-PET/PET_wiki/assets/112566149/e676ca54-58ed-4d3d-9dcc-71a30f87edab" width="20%" height="20%"/> <br/>
 The learned YOLO model is used in the Flask server. The image received from Node.js is analyzed for posture using YOLO, and the analyzed value is returned to Node.js.
+
+```python
+# 학습된 모델 파일의 경로
+best_model_path = "./train8/weights/best.pt"
+# 학습된 모델을 로드
+best_model = YOLO(best_model_path)
+```
+Upload the YOLO model to be used in Flask.
+
+```python
+# 이미지를 YOLO 모델에 입력
+results = model.predict(image)
+```
+The image provided by Node.js is put into the YOLO model to derive the result.
 
 ```python
 @app.route("/upload", methods=["POST"])
