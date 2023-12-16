@@ -1,13 +1,13 @@
 https://github.com/GCU-PET/flask.git
 
 #YOLOv8 Training
-<img src="https://github.com/GCU-PET/PET_wiki/assets/112566149/3b4e0901-849e-45cd-a018-3f9e2336ad16" width="50" height="50"/>
+<img src="https://github.com/GCU-PET/PET_wiki/assets/112566149/3b4e0901-849e-45cd-a018-3f9e2336ad16" width="50%" height="50%"/> <br/>
 Initially, Yolo8n was used, and it was trained with epoch=100.
 
-![image](https://github.com/GCU-PET/PET_wiki/assets/112566149/6706f91a-a32e-47b4-99cd-b003df55dea2)
+<img src="https://github.com/GCU-PET/PET_wiki/assets/112566149/6706f91a-a32e-47b4-99cd-b003df55dea2" width="50%" height="50%"/> <br/>
 The second used YOLO8m, and was trained with epoch=300.
 
-![image](https://github.com/GCU-PET/PET_wiki/assets/112566149/c7cbd253-f8aa-4fd4-9bf0-bc5019e71602)
+<img src="https://github.com/GCU-PET/PET_wiki/assets/112566149/c7cbd253-f8aa-4fd4-9bf0-bc5019e71602" width="50%" height="50%"/> <br/>
 The third used YOLO8n, and was trained with epoch=100.
 
 I tried to make a model with better accuracy by making them learn several times.
