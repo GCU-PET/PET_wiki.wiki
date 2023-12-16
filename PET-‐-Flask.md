@@ -1,7 +1,7 @@
 https://github.com/GCU-PET/flask.git
 
 #YOLOv8 Training
-![image](https://github.com/GCU-PET/PET_wiki/assets/112566149/3b4e0901-849e-45cd-a018-3f9e2336ad16)
+<img src="https://github.com/GCU-PET/PET_wiki/assets/112566149/3b4e0901-849e-45cd-a018-3f9e2336ad16" width="50" height="50"/>
 Initially, Yolo8n was used, and it was trained with epoch=100.
 
 ![image](https://github.com/GCU-PET/PET_wiki/assets/112566149/6706f91a-a32e-47b4-99cd-b003df55dea2)
