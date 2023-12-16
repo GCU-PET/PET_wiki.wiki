@@ -29,11 +29,4 @@ In case of abnormal behavior, the system sends a notification to alert the user.
 <img width="700" alt="image" src="https://github.com/GCU-PET/PET_wiki/assets/127282538/a44205b8-2eb9-4e12-95a0-2e8e441560fd">    
 <img width="512" alt="image" src="https://github.com/GCU-PET/PET_wiki/assets/127282538/5e7c677a-b150-417d-93f7-0151c7f81875">    
    
-As shown in the above image,
-
-## YOLOv8 & Flask
-
-
-## Server
-
-## Android APP
+As shown in the above image, 
