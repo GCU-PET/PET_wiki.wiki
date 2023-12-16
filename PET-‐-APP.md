@@ -14,7 +14,7 @@ github address - https://github.com/GCU-PET/PET_APP_DEV.git
 
 ## 홈 탭
 앱을 실행시키면 처음으로 보이는 화면이며, 반려동물의 행동정보의 통계를 확인할 수 있습니다.
-<br>
+<br><br>
 <img src="https://github.com/GCU-PET/PET_wiki/assets/127282538/9ca81a5b-c6b9-48d8-a9b4-83b3510ccf3a" width="25%">
 
 
