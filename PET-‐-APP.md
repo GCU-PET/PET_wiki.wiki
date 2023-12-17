@@ -74,5 +74,5 @@ Use the SendDataTask.java class to exchange data with the server.
                 }
             }
         }
-
+    }
 <br>
