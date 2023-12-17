@@ -37,4 +37,43 @@ You can modify user information and check the board in the User tab.
 <br>
 
 ## Server Connection
+<br>
+Use the SendDataTask.java class to exchange data with the server.
+
+    public class SendDataTask extends AsyncTask<String, Void, String> {
+        private final OnTaskCompleted listener;
+
+        public SendDataTask(OnTaskCompleted listener) {
+            this.listener = listener;
+        }
+
+
+        @Override
+        protected String doInBackground(String... strings) {
+            // Create a JSON array and store the contents of 'strings' in the appropriate format.
+            // Send data to the server
+            //  receive response data.
+            // Close the connection
+        }
+
+        // Method executed after contacting the server.
+        @Override
+        protected void onPostExecute(String result) {
+            if (result != null) {
+                // Perform the task utilizing the "result".
+                Log.e("Result", "Result received: " + result);
+
+                if ("success".equals(result)) {
+                    Log.e("test", "true");
+                } else {
+                    Log.e("test", "false");
+                }
+
+                if (listener != null) {
+                    listener.onTaskCompleted(result);
+                }
+
+            }
+
+        }
 
