@@ -72,8 +72,7 @@ Use the SendDataTask.java class to exchange data with the server.
                 if (listener != null) {
                     listener.onTaskCompleted(result);
                 }
-
             }
-
         }
 
+<br>
