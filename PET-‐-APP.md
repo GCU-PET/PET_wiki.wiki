@@ -6,73 +6,44 @@ Our app is composed of three tabs.
 <br>
 1. Camera Tab
 2. Home Tab
-3. User Tab
+3. Community Tab
+3. UserInfo Tab
 
-## Login Screen 
+## Login Screen & SignUp Screen
 <br>
 When you first access the app, a login screen will appear. If you don't have an account, you can proceed to the sign-up page.
 <br><br>
-<img src="https://github.com/GCU-PET/PET_wiki/assets/127282538/b6eb87d2-3f39-47d8-9384-2bab02f30ec8" width="25%">
-<img src="https://github.com/GCU-PET/PET_wiki/assets/127282538/8cbc7393-5a19-4474-a1f3-513965f977be" width="25%">
+<img src="https://github.com/GCU-PET/PET_wiki/assets/127282538/20a0f238-5f22-4dc8-953b-100a0fd0a122" width="25%">
+<img src="https://github.com/GCU-PET/PET_wiki/assets/127282538/57d5192b-f3eb-4d93-924f-76136ddbc7e6" width="25%">
 <br>
 
 ## Camera Tab
 <br>
 The Camera tab is connected to the home camera, allowing users to view the live feed from the home camera in real-time.
+Enter username to "name" and camera role to "role (user or cam)". If the role is 'cam', it transmits the camera video, and if the role is 'user', it receives the camera video.
+<br><br>
+<img src="https://github.com/GCU-PET/PET_wiki/assets/127282538/ea24534a-25f9-4690-a973-cc0e9baeba37" width="25%">
+<br>
 
 ## Home Tab
 <br>
-The Home tab is where users can view statistical information on their pet's behavior.
+The Home tab is where users can see time log list of their pet's behavior for last 6 days.
 <br><br>
-<img src="https://github.com/GCU-PET/PET_wiki/assets/127282538/9ca81a5b-c6b9-48d8-a9b4-83b3510ccf3a" width="25%">
+<img src="https://github.com/GCU-PET/PET_wiki/assets/127282538/ac3c153c-a1d5-48b4-acfb-b8693ad62a8f" width="25%">
 <br>
 
-## User Tab
+## Community Tab
 <br>
-You can modify user information and check the board in the User tab.
+In community tab, Users can create posts or view posts created by other users.
 <br> <br>
-<img src="https://github.com/GCU-PET/PET_wiki/assets/127282538/01d56897-1b84-4123-b386-d31a1823ca77" width="25%">
-<img src="https://github.com/GCU-PET/PET_wiki/assets/127282538/42d621ef-1098-42f1-a1d2-b05b1fcf03f5" width="25%">
-<img src="https://github.com/GCU-PET/PET_wiki/assets/127282538/54fb290b-e470-4c99-a598-bea7b04ef672" width="25%">
+<img src="https://github.com/GCU-PET/PET_wiki/assets/127282538/a5985928-ef52-4f30-a1c6-70fdb821d19b" width="25%">
+<img src="https://github.com/GCU-PET/PET_wiki/assets/127282538/6fa7041a-74e1-4005-a7b1-c1903e43a925" width="25%">
+<img src="https://github.com/GCU-PET/PET_wiki/assets/127282538/b84aec57-bc35-49bc-b557-f62a58dff7b3" width="25%">
+
+## UserInfo Tab
 <br>
+You can check the user information in the User tab. 
+<br> <br>
+<img src="https://github.com/GCU-PET/PET_wiki/assets/127282538/d3a8ea76-58de-4c10-b0cf-638a9f885f11" width="25%">
 
-## Server Connection
-<br>
-Use the SendDataTask.java class to exchange data with the server.
-
-    public class SendDataTask extends AsyncTask<String, Void, String> {
-        private final OnTaskCompleted listener;
-
-        public SendDataTask(OnTaskCompleted listener) {
-            this.listener = listener;
-        }
-
-
-        @Override
-        protected String doInBackground(String... strings) {
-            // Create a JSON array and store the contents of 'strings' in the appropriate format.
-            // Send data to the server
-            //  receive response data.
-            // Close the connection
-        }
-
-        // Method executed after contacting the server.
-        @Override
-        protected void onPostExecute(String result) {
-            if (result != null) {
-                // Perform the task utilizing the "result".
-                Log.e("Result", "Result received: " + result);
-
-                if ("success".equals(result)) {
-                    Log.e("test", "true");
-                } else {
-                    Log.e("test", "false");
-                }
-
-                if (listener != null) {
-                    listener.onTaskCompleted(result);
-                }
-            }
-        }
-    }
 <br>
