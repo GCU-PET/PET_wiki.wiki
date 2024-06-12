@@ -41,5 +41,5 @@ As shown in the above image,
 * The classified data is then stored on the server, and the stored data is made available for user verification through the app.   
 
 ***
-## Flask server (YOLOv8)
+> Flask server (YOLOv8)
 https://github.com/GCU-PET/flask/wiki
