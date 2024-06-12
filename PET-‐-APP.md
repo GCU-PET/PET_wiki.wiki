@@ -47,3 +47,21 @@ You can check the user information in the User tab.
 <img src="https://github.com/GCU-PET/PET_wiki/assets/127282538/d3a8ea76-58de-4c10-b0cf-638a9f885f11" width="25%">
 
 <br>
+
+
+## How to connect the camera
+First, please access the following page.
+https://feople-eeho.com/home
+
+You will be presented with fields where you can enter the Roomname and Role.
+In Roomname, enter the Username you use within the app.
+In Role, enter ‘cam’.
+You can see the screen as it appears through the camera.
+
+For the next step, go to the camera tab in the app.
+
+You will be faced with the same screen.
+
+In Roomname, enter your Username as before.
+Please enter 'user' in Role.
+Then you will be able to see that the camera is connected.
