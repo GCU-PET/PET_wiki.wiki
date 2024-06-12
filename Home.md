@@ -41,7 +41,8 @@ As shown in the above image,
 * The classified data is then stored on the server, and the stored data is made available for user verification through the app.  
 
 # DEMO
-<iframe width="853" height="480" src="https://www.youtube.com/embed/30CmUwYl45s" title="[가천대학교 2024 1학기 졸업작품3] 5분반 6조 PET Demo Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+https://www.youtube.com/watch?v=30CmUwYl45s
+
 ***
 > Flask server (YOLOv8)
 https://github.com/GCU-PET/flask/wiki
