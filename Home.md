@@ -22,6 +22,8 @@ We aim to develop a system that analyzes abnormal behaviors or emotions in pets 
  
 # Techniques
 <img src="https://github.com/GCU-PET/PET_wiki/assets/112566149/4114fb96-7983-4559-bcaa-b842bce73d24" width="40%" height="40%">
+> Flask server (YOLOv8)
+https://github.com/GCU-PET/flask/wiki
 
 # Overall Structure
 The overall structure is as follows :    
@@ -42,7 +44,3 @@ As shown in the above image,
 
 # DEMO
 https://www.youtube.com/watch?v=30CmUwYl45s
-
-***
-> Flask server (YOLOv8)
-https://github.com/GCU-PET/flask/wiki
