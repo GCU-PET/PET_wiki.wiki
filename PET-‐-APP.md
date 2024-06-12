@@ -8,6 +8,7 @@ Our app is composed of three tabs.
 2. Home Tab
 3. Community Tab
 3. UserInfo Tab
+5. How to connect the camera
 
 ## Login Screen & SignUp Screen
 <br>
