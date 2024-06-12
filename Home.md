@@ -42,7 +42,7 @@ As shown in the above image,
 
 # DEMO
 https://www.youtube.com/watch?v=30CmUwYl45s
-
+[![Video Label](http://img.youtube.com/vi/30CmUwYl45s/0.jpg)]
 ***
 > Flask server (YOLOv8)
 https://github.com/GCU-PET/flask/wiki
