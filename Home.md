@@ -38,7 +38,10 @@ The overall structure is as follows :
 As shown in the above image,    
 * Using a webcam, Node.js extracts images from animal (video) recognition every second (subject to modification later).    
 * The images received by the Node.js server are classified using YOLOv8 and Flask to determine the posture or appearance of the animal.   
-* The classified data is then stored on the server, and the stored data is made available for user verification through the app.   
+* The classified data is then stored on the server, and the stored data is made available for user verification through the app.  
+
+# DEMO
+https://www.youtube.com/watch?v=30CmUwYl45s
 
 ***
 > Flask server (YOLOv8)
