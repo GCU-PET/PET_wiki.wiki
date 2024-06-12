@@ -1,4 +1,7 @@
 https://github.com/GCU-PET/node_server.git   <br>
+
+##Swagger API List
+https://feople-eeho.com/api/api-docs/
     
 # server.js<br>
 The main file that runs our server and contains the major libraries declared.<br>
