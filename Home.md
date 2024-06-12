@@ -19,8 +19,10 @@ However, simply installing a home camera does not necessarily lead to a quick re
 
 Our team have decided to focus on analyzing the behavior of companion animals.    
 We aim to develop a system that analyzes abnormal behaviors or emotions in pets and provides this information to pet owners through a mobile app.
+ 
+# Techniques
+<img src="https://github.com/GCU-PET/PET_wiki/assets/112566149/4114fb96-7983-4559-bcaa-b842bce73d24" width="40%" height="40%">
 
-   
 # Overall Structure
 The overall structure is as follows :    
 * The camera transmits video information to the server, where the footage is analyzed to initially detect the presence of the companion animal.      
